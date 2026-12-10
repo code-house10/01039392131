@@ -4,7 +4,7 @@ const path = require('path');
 const OUT = path.join(__dirname, 'site');
 const out = f => path.join(OUT, f);
 
-const P1 = '01012151880', P2 = '01122821529';
+const P1 = '01039392131', P2 = '01005366727';
 const base = 'https://ik.imagekit.io/mkek1asn5/images/adway/';
 
 // Images grouped by what they show.
@@ -150,7 +150,16 @@ const header = `
 <ul class="topbar__date list-unstyled"><li><span class="topbar__date__icon"><i class="icon-delivery-truck"></i></span><span>نقل • تغليف • فك وتركيب • ونش رفع</span></li></ul>
 </div></div></div>`;
 
+const MAP_Q = encodeURIComponent('ميدان الجيش، القاهرة');
 const footer = `
+<section class="moving-map section-space"><div class="container">
+${secTitle('موقعنا', 'تجدنا في منطقة ميدان الجيش بالقاهرة', true)}
+<div class="moving-map__frame">
+<iframe src="https://maps.google.com/maps?q=${MAP_Q}&z=16&hl=ar&output=embed" title="موقع ${BRAND} - ميدان الجيش" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+<div class="map-pin" aria-hidden="true"><div class="map-pin__card"><img src="${LOGO}" alt=""><strong>${BRAND}</strong><small>ميدان الجيش - القاهرة</small></div><span class="map-pin__point"></span><span class="map-pin__pulse"></span></div>
+</div>
+<div class="moving-map__actions">${btn('افتح الموقع في خرائط جوجل', `https://www.google.com/maps/search/?api=1&query=${MAP_Q}`)}${btn(`اتصل <bdi>${P1}</bdi>`, `tel:${P1}`, 'transwide-btn--black')}</div>
+</div></section>
 <section class="cta-one"><div class="container"><div class="cta-one__inner"><div class="row gutter-y-30 align-items-center">
 <div class="col-lg-7"><div class="sec-title wow fadeInUp" data-wow-duration="1500ms"><div class="sec-title__top"><h6 class="sec-title__tagline">جاهز للنقلة؟</h6><img src="assets/images/shapes/sec-title-shape-1-5.png" alt="" class="sec-title__shape"></div><h3 class="sec-title__title">اتصل بنا الآن ونرتب معك كل تفاصيل نقل العفش</h3></div></div>
 <div class="col-lg-5 wow fadeInUp" data-wow-duration="1500ms" data-wow-delay="100ms"><div class="cta-one__button">${btn(`اتصل <bdi>${P1}</bdi>`, `tel:${P1}`)}</div></div>
